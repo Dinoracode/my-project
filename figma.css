@@ -1,0 +1,416 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+body{
+    background-color: #CBDCEB;
+}
+.container{
+    background-color: white;
+    width: 100%;
+    height: 100%;
+    /* border: 1px solid black; */
+}
+header{
+    
+    margin-top: 20px;
+     height: 65px;
+     width: 100%;
+     display:flex;
+     justify-content:center;
+     align-items: center;
+     box-shadow: 0px 0px 10px rgb(169, 169, 169);
+     /* border: 1px solid black; */
+}
+a {
+    text-decoration: none;
+    font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    padding-left: 25px;
+    color: black;
+}
+.card{  
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 30px;
+    padding-right: 390px;
+}
+h2{
+   background-color: #0BA6DF;
+   color: white;
+   width: 180px;
+   height: 42px;
+   margin-left: 25px;
+   align-items: 15px;
+   text-align: center;
+   padding-top: 10px;
+   font-size: 18px;
+   border-radius: 6px;
+}
+section{ 
+     padding-top: 100px;
+     /* width: 1500px;  */
+     gap: 250px;
+     height: 450px;
+     opacity: 1;
+     display: flex;
+     justify-content:center;
+}
+.section{
+    padding-top: 50px;
+    
+}
+.section1{
+    /* margin-right: 200px; */
+    width: 480px;
+
+}
+.section1 h3{
+    /* margin-right: 30px; */
+    font-weight: 700;
+    font-family:Open Sans;
+   font-size: 35px;
+   
+}
+
+.section1 p{
+    width: 465px;
+    height: 74px;
+    line-height: 1.4;
+    margin-top:20px;
+    font-family:Open Sans;
+    font-weight: 400;
+    font-size: 18px;
+}
+.rasm img{
+    /* margin-right:25px; */
+    width: 458px;
+    height: 258px;
+}
+.section1 button{
+    background-color: #00BAFC;
+    color: white;
+    width: 232px;
+    height: 40px;
+    font-size: 17px;
+    border-radius: 5px;
+    border: none;
+    margin-top: 25px}
+
+    /* 3 div */
+.cont{
+    width: 100%;
+    height: 870px;
+}
+.cont .hh{
+    margin-top: 60px;
+     text-align: center;
+     font-family: Open Sans;
+     font-size: 24px;
+}
+.cont .pp{
+    width: 719px;
+    margin: 0 auto;
+    text-align: center;
+    justify-content: center;
+    font-family: Open Sans;
+     font-size: 16px;
+}
+.blok{
+    display: flex;
+    gap: 55px;
+    justify-content: center;
+    align-items: center;
+}
+.blok div{
+  
+    border-radius: 5px;
+    margin-top: 25px;
+    box-shadow: 0px 0px 10px rgb(166, 166, 166);
+    width: 320px;
+    height: 260px;
+}
+.blok div img{
+    display: block;
+    margin: 15px auto;
+    justify-content: center;
+    align-items: center;
+    width: 202px;
+    height: 130px;
+}
+.blok div h3{
+    font-family: Open Sans;
+    font-size: 20px;
+    font-weight: 700;
+    text-align: center;
+}
+.blok div p{
+    text-align: center;
+    font-size: 16px;
+    font-family: Open Sans;
+    margin-top: 20px;
+}
+.blok1{
+    display: flex;
+    gap: 55px;
+    justify-content: center;
+    align-items: center;
+}
+.blok1 div{
+    border-radius: 5px;
+    margin-top: 40px;
+    box-shadow: 0px 0px 10px rgb(166, 166, 166);
+    width: 320px;
+    height: 260px;
+}
+.blok1 div img{
+    display: block;
+    margin: 15px auto;
+    justify-content: center;
+    align-items: center;
+    width: 202px;
+    height: 130px;
+}
+.blok1 div h3{
+    font-family: Open Sans;
+    font-size: 20px;
+    font-weight: 700;
+    text-align: center;
+}
+.blok1 div p{
+    text-align: center;
+    font-size: 16px;
+    font-family: Open Sans;
+    margin-top: 20px;
+}
+
+.btn{
+    display: flex;
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+}
+.btn button{
+    border: none;
+    width: 167px;
+    height: 40px;
+    margin-top: 24px;
+    border-radius: 5px;
+  color: white;
+  font-size: 15px;
+  background-color:#00BAFC ;
+}
+.btn a{
+    text-decoration: underline;
+    color: #00BAFC;
+    margin-top: 24px;
+}
+/* 4 div  */
+.club{
+    width: 100%;
+    height:1600px ;
+}
+.club .ss{
+    text-align: center;
+    font-family: Open Sans;
+    font-weight: 700;
+    font-size: 24px;
+    margin-top: -10px;
+}
+.club .kk{
+    width:718px;
+    margin: 0 auto;
+    font-family: Open Sans;
+    /* font-weight: 700; */
+    font-size: 16px;
+    text-align: center;
+    margin-top: 15px;
+}
+.club .dd{
+    /* text-align: center; */
+    justify-content: space-between;
+    align-items: center;
+    margin: 0 auto;
+    width: 832px;
+    height: 273px;
+    display: flex;
+    gap: 20px;
+}
+.dd img{
+    width:220px;
+    height: 171px;
+}
+/* .dd:nth-child(1) {
+    width: 300px;
+    height: 270px;
+  }
+.dd:nth-child(2) {
+    width: 300px;
+    height: 224px;
+  }
+.dd:nth-child(3) {
+    width: 300px;
+    height: 254px;
+  }
+.dd:nth-child(4) {
+    width: 300px;
+    height: 170px;
+}
+.box:nth-child(5) {
+    width: 300px;
+    height: 230px;
+}
+.dd .mm{
+     width: 500px;
+     height: 80px;
+     gap: 8px;
+} */
+.mm h3{
+    font-family: Open Sans;
+    font-weight: 700px;
+    font-size: 20px;
+    color: black;
+}
+.mm p{
+    margin-top: 10px;
+    font-family: Open Sans;
+    font-weight: 400;
+    font-size: 16px;
+}
+.ll{ 
+    margin-top: 30px;
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+}
+.ll button{
+    width: 160px;
+    height: 40px;
+    border-radius: 5px;
+    background-color: #00BAFC;
+    color: white;
+    font-size: 16px;
+    border: none;
+}
+.bold{
+    background-color: #00BAFC;
+    width: 100%;
+    height: 543px;
+}
+.bold h4{
+    padding-top: 60px;
+    color: white;
+    font-family: Open Sans;
+    font-weight: 700;
+    font-size: 24px;
+    text-align: center;
+}
+.bold p{
+    color: white;
+    margin: 0 auto;
+    text-align: center;
+    width: 700px;
+    height: 48px;
+    font-family: Open Sans;
+    margin-top: 15px;
+}
+
+/* 6 div  */
+footer{
+    width: 100%;
+    height: 338px;
+    /* margin-top: 3571px; */
+    background-color: black;
+    display: flex;
+    color: white;
+}
+.foott{
+    width: 350px;
+    height: 160px;
+    margin-top: 56px;
+    padding-left: 100px;
+}
+.foott h4{
+    font-family: Open Sans;
+    font-size: 20px;
+    font-weight: 700;
+   
+}
+.foott p{
+    font-family: Open Sans;
+    font-weight: 400;
+    font-size: 16px;
+    margin-top: 15px;
+}
+.foot1{
+     margin-top: 56px;
+    width: 140px;
+    height: 226px;
+    margin-left:100px ;
+}
+.foot1 h5{
+    font-size: 20px;
+    font-weight: 700;
+    font-family: Open Sans;
+ 
+}
+.foot1 p{
+    font-size: 14px;
+   
+    padding-top: 14px;
+    font-family: Open Sans;
+}
+.foot2{
+    margin-left: 100px;
+    padding-top: 56px;
+}
+.foot2 h5{
+    font-size: 20px;
+    font-weight: 700;
+    font-family: Open Sans;
+}
+.foot2 p{
+    font-size: 14px;
+    padding-top: 14px;
+   
+    font-family: Open Sans;
+}
+i {
+    margin-right: 8px;
+    font-size: 20px;
+    vertical-align: middle;
+}
+
+.form{
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+    margin: 0 auto;
+}
+.form input{
+    display:block;
+     margin-top: 15px;
+     width:220px ;
+     height: 40px;
+     text-align: center;
+     font-size: 15px;
+     border-radius: 5px;
+     border: none;
+}
+.form select{
+    width: 220px;
+    height: 40px;
+    text-align: center;
+   margin-top: 15px;
+   border-radius: 5px;
+   border: none;
+}
+.form button{
+      width: 180px;
+      height: 35px;
+      border: none;
+      border-radius: 5px;
+      margin-top: 100px;
+}
